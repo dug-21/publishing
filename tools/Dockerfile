@@ -2,7 +2,7 @@
 # The Makefile runs all targets inside this image, locally and in CI.
 FROM verapdf/cli:v1.30.4@sha256:f085855d442ad415e79fabbabcdd1803c2db4ee097cd5b94506c95ecdcfa1728 AS verapdf
 
-FROM node:26-trixie-slim@sha256:e6bedef217677b276c591795e169840edd9096dbf13f29df8ef8d1856b8820bc
+FROM node:26-trixie-slim@sha256:0266f6c9d930c7e62881a56f737231ea23fc02b0e96703da0784a09032f71389
 
 ARG ASCIIDOCTOR_VERSION=2.0.26
 ARG VALE_VERSION=3.27.0
